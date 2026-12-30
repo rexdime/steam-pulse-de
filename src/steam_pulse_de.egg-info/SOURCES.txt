@@ -1,8 +1,0 @@
-README.md
-pyproject.toml
-src/steam_pulse/__init__.py
-src/steam_pulse_de.egg-info/PKG-INFO
-src/steam_pulse_de.egg-info/SOURCES.txt
-src/steam_pulse_de.egg-info/dependency_links.txt
-src/steam_pulse_de.egg-info/requires.txt
-src/steam_pulse_de.egg-info/top_level.txt
