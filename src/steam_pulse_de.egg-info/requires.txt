@@ -1,0 +1,5 @@
+psycopg[binary]>=3.3
+
+[dev]
+pytest>=8.0
+ruff>=0.8
